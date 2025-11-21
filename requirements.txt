@@ -1,0 +1,5 @@
+aiogram==3.0.0b7
+flask
+requests
+beautifulsoup4
+pillow
